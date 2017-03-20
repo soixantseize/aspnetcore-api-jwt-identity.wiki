@@ -1,7 +1,7 @@
 ## Framework
-### ASP.NET Core
+* **ASP.NET Core**
 
 ## Features
-### Entity Framework
-### MVC
-### Identity
+* **Entity Framework** <br/>
+* **MVC** <br/>
+* **Identity** <br/>
